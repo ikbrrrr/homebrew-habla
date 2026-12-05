@@ -1,6 +1,6 @@
 cask "habla" do
-  version "2.4.1"
-  sha256 "77bc96db676f441348582f6b1c7a181eab55e19dc46f9986da57b286ce0e4dea"
+  version "2.5.0"
+  sha256 "1b9eb6596401def5fde731dea38dbb4e4be9d043c05dae45f41c5bf218d3cb79"
 
   url "https://github.com/ikbrrrr/homebrew-habla/releases/download/v#{version}/Habla-#{version}-arm64.zip"
   name "Hablá"
